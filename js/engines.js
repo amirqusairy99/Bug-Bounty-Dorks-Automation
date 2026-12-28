@@ -1,9 +1,10 @@
 /* Search engines and per-engine query translation.
  *
- * The dork set is written in Google syntax. Other engines support a subset,
- * and sending them an operator they do not implement returns nothing at all -
- * worse than a broader query. Each engine therefore declares how to rewrite
- * the operators it cannot handle.
+ * The dork set is written in Brave Search syntax: the documented operator set
+ * is site:, intitle:, inbody:, inpage:, filetype:, quotes, - and OR/NOT.
+ * Other engines support a subset, and sending an engine an operator it does
+ * not implement returns nothing at all - worse than a broader query. Each
+ * engine therefore declares how to rewrite the operators it cannot handle.
  *
  * `or`     alternation token: Google and Yandex read `|`, the rest need `OR`.
  * `ops`    per-operator rule:
@@ -18,7 +19,7 @@ var ENGINES = {
     name: 'Google',
     url: 'https://www.google.com/search?q=',
     or: '|',
-    ops: {},
+    ops: { inbody: 'intext' },
     note: null
   },
 
@@ -27,7 +28,7 @@ var ENGINES = {
     name: 'Startpage',
     url: 'https://www.startpage.com/sp/search?query=',
     or: '|',
-    ops: {},
+    ops: { inbody: 'intext' },
     note: null
   },
 
@@ -35,25 +36,27 @@ var ENGINES = {
     name: 'DuckDuckGo',
     url: 'https://duckduckgo.com/?q=',
     or: 'OR',
-    ops: { intext: 'strip' },
-    note: 'No intext: support - those phrases are searched as plain text.'
+    ops: { inbody: 'strip' },
+    note: 'No inbody: support - those phrases are searched as plain text.'
   },
 
+  // The dork set is already in Brave's documented operator language
+  // (site:, intitle:, inbody:, inpage:, filetype:, quotes, - and OR/NOT).
   brave: {
     name: 'Brave',
     url: 'https://search.brave.com/search?q=',
     or: 'OR',
-    ops: { intext: 'strip' },
-    note: 'No intext: support - those phrases are searched as plain text.'
+    ops: {},
+    note: null
   },
 
-  // Microsoft suspended inurl: in 2007 and never implemented intext:.
+  // Microsoft suspended inurl: in 2007; the modern set maps natively.
   bing: {
     name: 'Bing',
     url: 'https://www.bing.com/search?q=',
     or: 'OR',
-    ops: { intext: 'strip', inurl: 'strip' },
-    note: 'Bing dropped inurl: and has no intext:, so URL and body filters become plain terms.'
+    ops: {},
+    note: null
   },
 
   // Yandex uses its own operator language: site:, mime:, and little else that
@@ -62,7 +65,7 @@ var ENGINES = {
     name: 'Yandex',
     url: 'https://yandex.com/search/?text=',
     or: '|',
-    ops: { intext: 'strip', inurl: 'strip', intitle: 'strip', filetype: 'mime' },
+    ops: { inbody: 'strip', intitle: 'strip', filetype: 'mime' },
     note: 'Yandex supports only site: and mime:; other filters become plain terms.'
   }
 };
@@ -70,7 +73,7 @@ var ENGINES = {
 // The only file types Yandex's mime: operator recognises.
 var YANDEX_MIME = ['html', 'pdf', 'doc', 'docx', 'ppt', 'pptx', 'xls', 'xlsx', 'rtf', 'swf'];
 
-var OPERATOR_RE = /(-?)\b(site|inurl|intext|intitle|filetype):("[^"]*"|\S+)/g;
+var OPERATOR_RE = /(-?)\b(site|inurl|intext|inbody|intitle|filetype):("[^"]*"|\S+)/g;
 
 /** Quote a stripped value when it holds punctuation, to keep it one term. */
 function quoteTerm(value) {
@@ -79,8 +82,8 @@ function quoteTerm(value) {
 }
 
 /**
- * Rewrite a Google-syntax query into what the chosen engine understands.
- * Google and Startpage pass through untouched.
+ * Rewrite the Brave-syntax dork set into what the chosen engine understands.
+ * Brave itself runs them unchanged.
  */
 function translateOperators(query, engine) {
   var rules = engine.ops;
@@ -107,7 +110,7 @@ function translateOperators(query, engine) {
   });
 }
 
-/** Surface how faithfully the chosen engine can run Google-syntax dorks. */
+/** Surface how faithfully the chosen engine can run the Brave-syntax dorks. */
 function showEngineNote() {
   var note = document.getElementById('engine-note');
   var text = selectedEngine().note;

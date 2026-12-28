@@ -241,7 +241,7 @@ function renderDorkPanel(entries, engine, heading) {
 
     var a = document.createElement('a');
     a.className = 'dork';
-    // Without this, RTL phrases reorder the surrounding intext:"..." syntax
+    // Without this, RTL phrases reorder the surrounding inbody:"..." syntax
     // and the operators read scrambled. The RTL run itself stays correct.
     a.setAttribute('dir', 'ltr');
     a.href = searchUrl(entry.query, engine);
@@ -392,6 +392,7 @@ function applyHash() {
   }
 
   if (state.engine) document.getElementById('engine').value = state.engine;
+  showEngineNote();
 
   if (state.mode === 'programs') {
     var region = document.getElementById('region');

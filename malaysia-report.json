@@ -1,0 +1,1403 @@
+{
+  "sql.com.my": [
+    {
+      "host": "alpha.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "api.e-leave.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://api.e-leave.sql.com.my/",
+      "status": 404,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 404"
+    },
+    {
+      "host": "api.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://api.sql.com.my/",
+      "status": 200,
+      "title": "Welcome to nginx!",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "babel.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "beta.connect.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "beta.dev.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "beta.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "bi.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://bi.sql.com.my/",
+      "status": 200,
+      "title": "SQL Dashboard",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "cdn.dev.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "cdn.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://cdn.sql.com.my/",
+      "status": 200,
+      "title": "SQL Account HQ | Best Accounting Software Malaysia | Free Onsite Demo",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "jQuery",
+        "Bootstrap",
+        "Google Analytics"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "cloud.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "connect.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://connect.sql.com.my/",
+      "status": 200,
+      "title": "SQL Connect",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "connect2.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "ctos.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "ddns.dev.sql.com.my",
+      "ips": [
+        "52.221.120.33",
+        "54.179.138.43"
+      ],
+      "url": "https://ddns.dev.sql.com.my/",
+      "status": 403,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 403"
+    },
+    {
+      "host": "demo.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "docs.sql.com.my",
+      "ips": [
+        "172.66.44.138",
+        "172.66.47.118"
+      ],
+      "url": "https://docs.sql.com.my/",
+      "status": 200,
+      "title": "SQL Documentation",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "Docusaurus v3.9.2",
+      "tech": [
+        "WordPress",
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "download.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://download.sql.com.my/",
+      "status": 403,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 403"
+    },
+    {
+      "host": "download2.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "drive.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://drive.sql.com.my/login",
+      "status": 200,
+      "title": "SQL Drive",
+      "server": "",
+      "powered_by": "PHP/8.0.28",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "e-leave.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "gamma.dev.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "git.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "gobi-backend.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "guacd.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "gw-hq.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "id.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "inquiry.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://www.sql.com.my/landing-page/",
+      "status": 200,
+      "title": "Landing Page | E Stream MSC",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "jQuery",
+        "Bootstrap",
+        "Google Analytics"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "issue.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "koala.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://koala.sql.com.my/",
+      "status": 404,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 404"
+    },
+    {
+      "host": "lab.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "lab2.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "lan.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "mail.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "maintenance.sql.com.my",
+      "ips": [
+        "129.150.38.76"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "host": "mbb-dev.api.sql.com.my",
+      "ips": [
+        "13.215.243.130"
+      ],
+      "url": "https://mbb-dev.api.sql.com.my/",
+      "status": 404,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 404"
+    },
+    {
+      "host": "mbb.api.sql.com.my",
+      "ips": [
+        "54.255.47.13"
+      ],
+      "url": "https://mbb.api.sql.com.my/",
+      "status": 404,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 404"
+    },
+    {
+      "host": "mobi-demo.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://mobi-demo.sql.com.my/",
+      "status": 200,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "mobi.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "nas.lan.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "news.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://news.sql.com.my/",
+      "status": 200,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "newsletter.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://newsletter.sql.com.my/",
+      "status": 200,
+      "title": "listmonk - SQL Mailing list",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "pay-mobi-demo.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://pay-mobi-demo.sql.com.my/",
+      "status": 200,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "payroll.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "pereocean.cloud.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "pereocean.remote.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "phone.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "pocket.dev.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "pocket.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "private-cert.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "private.connect.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "private.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://private.sql.com.my/",
+      "status": 200,
+      "title": "SQL Connect - Private",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "rhb.api.sql.com.my",
+      "ips": [
+        "52.221.2.154"
+      ],
+      "url": "https://rhb.api.sql.com.my/",
+      "status": 404,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 404"
+    },
+    {
+      "host": "rhb.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "s3.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "s3.us-east-1.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://sql.com.my/",
+      "status": 200,
+      "title": "SQL Account HQ | Best Accounting Software Malaysia | Free Onsite Demo",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "jQuery",
+        "Bootstrap",
+        "Google Analytics"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "sqlacc-dashboard.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://bi.sql.com.my/",
+      "status": 200,
+      "title": "SQL Dashboard",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "storage.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "test.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "u1.sql.com.my",
+      "ips": [
+        "175.138.66.9"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "host": "uat.rhb.api.sql.com.my",
+      "ips": [
+        "3.0.111.92"
+      ],
+      "url": "https://uat.rhb.api.sql.com.my/",
+      "status": 401,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "HTTP 401"
+    },
+    {
+      "host": "vision.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://vision.sql.com.my/",
+      "status": 200,
+      "title": "SQL Vision",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "vpn-test.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "w2.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "wiki.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "wiki.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://wiki.sql.com.my/wiki/Main_Page",
+      "status": 200,
+      "title": "eStream Software",
+      "server": "",
+      "powered_by": "PHP/8.1.20",
+      "generator": "MediaWiki 1.39.3",
+      "tech": [
+        "jQuery",
+        "Bootstrap"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "wombat.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.api.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.beta.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.cloud.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.demo.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.dev.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.download.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.git.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.lab.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.lab2.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.payroll.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "https://www.sql.com.my/",
+      "status": 200,
+      "title": "SQL Account HQ | Best Accounting Software Malaysia | Free Onsite Demo",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "jQuery",
+        "Bootstrap",
+        "Google Analytics"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "www.wiki.dev.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "www2.sql.com.my",
+      "ips": [
+        "121.123.175.186"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "x-store-demo.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "",
+      "status": null,
+      "title": "",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>"
+    },
+    {
+      "host": "x-store.sql.com.my",
+      "ips": [
+        "175.138.66.10"
+      ],
+      "url": "https://x-store.sql.com.my/",
+      "status": 200,
+      "title": "X-Store",
+      "server": "",
+      "powered_by": "",
+      "generator": "",
+      "tech": [],
+      "tls_verified": true,
+      "error": ""
+    }
+  ],
+  "sitec.com.my": [
+    {
+      "host": "mail.sitec.com.my",
+      "ips": [
+        "104.21.13.200",
+        "172.67.157.83"
+      ],
+      "url": "https://mail.sitec.com.my/",
+      "status": 200,
+      "title": "SITEC|Selangor Information Technology & Ecommerce Council",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "WooCommerce",
+        "jQuery",
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "seaec.sitec.com.my",
+      "ips": [
+        "104.21.13.200",
+        "172.67.157.83"
+      ],
+      "url": "https://seaec.sitec.com.my/",
+      "status": 200,
+      "title": "SITEC Southeast Asia E-Commerce Conference 2016 | SEAEC",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "sitec.com.my",
+      "ips": [
+        "104.21.13.200",
+        "172.67.157.83"
+      ],
+      "url": "https://sitec.com.my/",
+      "status": 200,
+      "title": "SITEC|Selangor Information Technology & Ecommerce Council",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "WooCommerce",
+        "jQuery",
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "startupconnect.sitec.com.my",
+      "ips": [
+        "104.21.13.200",
+        "172.67.157.83"
+      ],
+      "url": "https://startupconnect.sitec.com.my/",
+      "status": 200,
+      "title": "Startup Connect | SITEC",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    },
+    {
+      "host": "www.sitec.com.my",
+      "ips": [
+        "104.21.13.200",
+        "172.67.157.83"
+      ],
+      "url": "https://sitec.com.my/",
+      "status": 200,
+      "title": "SITEC|Selangor Information Technology & Ecommerce Council",
+      "server": "cloudflare",
+      "powered_by": "",
+      "generator": "",
+      "tech": [
+        "WordPress",
+        "WooCommerce",
+        "jQuery",
+        "Cloudflare"
+      ],
+      "tls_verified": true,
+      "error": ""
+    }
+  ]
+}

@@ -75,7 +75,7 @@ pages only in their own language, so English-only dorks miss them.
 
 ## Both modes
 
-- **Six search engines with operator translation** — the dorks are Google syntax; Google and Startpage run them unchanged. Bing dropped `inurl:` in 2007 and has no `intext:`, and Yandex uses `mime:`/`host:` instead, so each query is rewritten per engine rather than just re-pointed. An unsupported operator degrades to a broader term instead of returning nothing.
+- **Six search engines with operator translation** — the dorks are written in Brave Search syntax (its documented operator set: `site:`, `intitle:`, `inbody:`, `filetype:`, quotes, `-` and `OR`), so Brave runs them unchanged. Google and Startpage rewrite `inbody:` as `intext:`; DuckDuckGo has no body operator, and Yandex uses `mime:` instead of `filetype:`, so each query is rewritten per engine rather than just re-pointed. An unsupported operator degrades to a broader term instead of returning nothing.
 - **Copy buttons** — grab a single dork or the whole set at once.
 - **Shareable URLs** — the mode, target or region, and engine all live in the hash: `#target/example.com/bing`, `#programs/nl`.
 
@@ -116,3 +116,4 @@ your engagement or bug bounty programme is your responsibility.
 Released under the [MIT License](LICENSE).
 
 Copyright &copy; 2026 Ashik Kunjumon
+"# Hunting-Scripts" 

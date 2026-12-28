@@ -3,117 +3,121 @@
  * {site}   -> the site: token built from the scope checkboxes
  * {domain} -> the bare domain, for off-site dorks that search third-party
  *             hosts for mentions of the target rather than the target itself
+ *
+ * Operators are limited to the Brave Search documented set: site:, intitle:,
+ * inbody:, inpage:, filetype:, quotes, - and OR. engines.js rewrites them for
+ * the other engines.
  */
 
 var TARGET_DORKS = [
   // recon & discovery
   { category: 'Recon & discovery', dork: '{site} -www -shop -share -blog -support' },
-  { category: 'Recon & discovery', dork: '{site} inurl:login | inurl:signin | inurl:sso | inurl:auth | intitle:"log in" | intitle:"sign in"' },
-  { category: 'Recon & discovery', dork: '{site} inurl:dev | inurl:test | inurl:staging | inurl:uat | inurl:qa | inurl:sandbox | inurl:preprod | inurl:demo' },
-  { category: 'Recon & discovery', dork: '{site} inurl:admin | inurl:administrator | inurl:panel | inurl:dashboard | inurl:console' },
-  { category: 'Recon & discovery', dork: '{site} inurl:api | inurl:/rest | inurl:/v1 | inurl:/v2 | inurl:/v3 | inurl:/graphql' },
-  { category: 'Recon & discovery', dork: '{site} inurl:unsubscribe | inurl:register | inurl:feedback | inurl:signup | inurl:contact | inurl:profile | inurl:comment | inurl:developer | inurl:affiliate | inurl:upload' },
+  { category: 'Recon & discovery', dork: '{site} login OR signin OR sso OR auth OR intitle:"log in" OR intitle:"sign in"' },
+  { category: 'Recon & discovery', dork: '{site} dev OR test OR staging OR uat OR qa OR sandbox OR preprod OR demo' },
+  { category: 'Recon & discovery', dork: '{site} admin OR administrator OR panel OR dashboard OR console' },
+  { category: 'Recon & discovery', dork: '{site} api OR "/rest" OR "/v1" OR "/v2" OR "/v3" OR "/graphql"' },
+  { category: 'Recon & discovery', dork: '{site} unsubscribe OR register OR feedback OR signup OR contact OR profile OR comment OR developer OR affiliate OR upload' },
 
   // API surface
-  { category: 'API surface', dork: '{site} inurl:apidocs | inurl:api-docs | inurl:swagger | inurl:api-explorer | inurl:redoc | inurl:openapi | intitle:"Swagger UI"' },
-  { category: 'API surface', dork: '{site} inurl:swagger.json | inurl:openapi.json | inurl:/v2/api-docs | inurl:/api-docs.json' },
-  { category: 'API surface', dork: '{site} inurl:/graphql | inurl:/graphiql | inurl:/v1/graphql | intitle:"GraphQL Playground" | intitle:"Apollo Studio"' },
-  { category: 'API surface', dork: '{site} inurl:/.well-known/openid-configuration | inurl:/oauth/authorize | inurl:/saml | inurl:jwks.json' },
-  { category: 'API surface', dork: '{site} inurl:/actuator | inurl:/actuator/health | inurl:/actuator/env | inurl:/actuator/mappings | inurl:/actuator/heapdump' },
+  { category: 'API surface', dork: '{site} apidocs OR api-docs OR swagger OR api-explorer OR redoc OR openapi OR intitle:"Swagger UI"' },
+  { category: 'API surface', dork: '{site} "swagger.json" OR "openapi.json" OR "/v2/api-docs" OR "/api-docs.json"' },
+  { category: 'API surface', dork: '{site} "/graphql" OR "/graphiql" OR "/v1/graphql" OR intitle:"GraphQL Playground" OR intitle:"Apollo Studio"' },
+  { category: 'API surface', dork: '{site} "/.well-known/openid-configuration" OR "/oauth/authorize" OR "/saml" OR "jwks.json"' },
+  { category: 'API surface', dork: '{site} "/actuator" OR "/actuator/health" OR "/actuator/env" OR "/actuator/mappings" OR "/actuator/heapdump"' },
 
   // injection-prone parameters
-  { category: 'Injection-prone params', dork: '{site} inurl:q= | inurl:s= | inurl:search= | inurl:query= | inurl:keyword= | inurl:lang= inurl:&' },
-  { category: 'Injection-prone params', dork: '{site} inurl:id= | inurl:pid= | inurl:category= | inurl:cat= | inurl:action= | inurl:sid= | inurl:dir= inurl:&' },
-  { category: 'Injection-prone params', dork: '{site} inurl:redirect= | inurl:redir= | inurl:return= | inurl:returnUrl= | inurl:continue= | inurl:next= | inurl:goto= | inurl:rurl=' },
-  { category: 'Injection-prone params', dork: '{site} inurl:http | inurl:url= | inurl:path= | inurl:dest= | inurl:html= | inurl:data= | inurl:domain= | inurl:callback=' },
-  { category: 'Injection-prone params', dork: '{site} inurl:include | inurl:dir | inurl:detail= | inurl:file= | inurl:folder= | inurl:inc= | inurl:locate= | inurl:doc= | inurl:path=' },
-  { category: 'Injection-prone params', dork: '{site} inurl:cmd | inurl:exec= | inurl:code= | inurl:do= | inurl:run= | inurl:read= | inurl:ping= | inurl:shell=' },
-  { category: 'Injection-prone params', dork: '{site} inurl:email= | inurl:phone= | inurl:name= | inurl:user= | inurl:password= | inurl:secret= | inurl:token= inurl:&' },
-  { category: 'Injection-prone params', dork: '{site} inurl:msg= | inurl:success= | inurl:display= | inurl:gift= | inurl:locale= | inurl:errorMessage= | inurl:aspxerrorpath=' },
-  { category: 'Injection-prone params', dork: '{site} inurl:&' },
+  { category: 'Injection-prone params', dork: '{site} "q=" OR "s=" OR "search=" OR "query=" OR "keyword=" OR "lang=" "&"' },
+  { category: 'Injection-prone params', dork: '{site} "id=" OR "pid=" OR "category=" OR "cat=" OR "action=" OR "sid=" OR "dir=" "&"' },
+  { category: 'Injection-prone params', dork: '{site} "redirect=" OR "redir=" OR "return=" OR "returnUrl=" OR "continue=" OR "next=" OR "goto=" OR "rurl="' },
+  { category: 'Injection-prone params', dork: '{site} http OR "url=" OR "path=" OR "dest=" OR "html=" OR "data=" OR "domain=" OR "callback="' },
+  { category: 'Injection-prone params', dork: '{site} include OR dir OR "detail=" OR "file=" OR "folder=" OR "inc=" OR "locate=" OR "doc=" OR "path="' },
+  { category: 'Injection-prone params', dork: '{site} cmd OR "exec=" OR "code=" OR "do=" OR "run=" OR "read=" OR "ping=" OR "shell="' },
+  { category: 'Injection-prone params', dork: '{site} "email=" OR "phone=" OR "name=" OR "user=" OR "password=" OR "secret=" OR "token=" "&"' },
+  { category: 'Injection-prone params', dork: '{site} "msg=" OR "success=" OR "display=" OR "gift=" OR "locale=" OR "errorMessage=" OR "aspxerrorpath="' },
+  { category: 'Injection-prone params', dork: '{site} "&"' },
 
   // exposed files
-  { category: 'Exposed files', dork: '{site} filetype:log | filetype:txt | filetype:conf | filetype:cnf | filetype:ini | filetype:env | filetype:sh | filetype:bak | filetype:backup | filetype:swp | filetype:old | filetype:tmp' },
-  { category: 'Exposed files', dork: '{site} filetype:json | filetype:yaml | filetype:yml | filetype:xml | filetype:config | filetype:properties | filetype:toml' },
+  { category: 'Exposed files', dork: '{site} filetype:log OR filetype:txt OR filetype:conf OR filetype:cnf OR filetype:ini OR filetype:env OR filetype:sh OR filetype:bak OR filetype:backup OR filetype:swp OR filetype:old OR filetype:tmp' },
+  { category: 'Exposed files', dork: '{site} filetype:json OR filetype:yaml OR filetype:yml OR filetype:xml OR filetype:config OR filetype:properties OR filetype:toml' },
   /* filetype: matches one extension, so a compound like .sql.gz has to be
      matched in the URL instead - filetype:sql.gz never returns anything. */
-  { category: 'Exposed files', dork: '{site} filetype:sql | filetype:sqlite | filetype:db | filetype:mdb | filetype:dbf | filetype:dump | inurl:.sql.gz' },
-  { category: 'Exposed files', dork: '{site} filetype:pem | filetype:key | filetype:crt | filetype:p12 | filetype:pfx | filetype:jks | filetype:ppk | filetype:rdp' },
-  { category: 'Exposed files', dork: '{site} inurl:.env | inurl:wp-config | inurl:config.json | inurl:settings.py | inurl:credentials | inurl:.npmrc' },
-  { category: 'Exposed files', dork: '{site} intitle:"index of" | inurl:/.git/ | inurl:/.svn/ | inurl:.DS_Store | inurl:/.hg/ | inurl:/.bzr/' },
-  { category: 'Exposed files', dork: '{site} inurl:.git-credentials | inurl:.gitconfig | inurl:.netrc | inurl:.dockercfg | inurl:.pypirc' },
-  { category: 'Exposed files', dork: '{site} inurl:backup.zip | inurl:backup.tar.gz | inurl:web.zip | inurl:site.zip | inurl:public_html.zip | inurl:www.zip' },
-  { category: 'Exposed files', dork: '{site} inurl:dump.sql | inurl:database.sql | inurl:db.sql | inurl:users.sql | inurl:setup.sql | inurl:backup.sql' },
-  { category: 'Exposed files', dork: '{site} filetype:orig | filetype:save | filetype:rej | filetype:sav | filetype:copy | filetype:inc' },
-  { category: 'Exposed files', dork: '{site} filetype:xls | filetype:xlsx | filetype:csv | filetype:doc | filetype:docx | filetype:ppt | filetype:pptx | filetype:pdf intext:confidential | intext:"internal use only" | intext:"do not distribute"' },
-  { category: 'Exposed files', dork: '{site} filetype:php | filetype:aspx | filetype:asp | filetype:jsp | filetype:jspx | filetype:do | filetype:action' },
+  { category: 'Exposed files', dork: '{site} filetype:sql OR filetype:sqlite OR filetype:db OR filetype:mdb OR filetype:dbf OR filetype:dump OR ".sql.gz"' },
+  { category: 'Exposed files', dork: '{site} filetype:pem OR filetype:key OR filetype:crt OR filetype:p12 OR filetype:pfx OR filetype:jks OR filetype:ppk OR filetype:rdp' },
+  { category: 'Exposed files', dork: '{site} ".env" OR wp-config OR "config.json" OR "settings.py" OR credentials OR ".npmrc"' },
+  { category: 'Exposed files', dork: '{site} intitle:"index of" OR "/.git/" OR "/.svn/" OR ".DS_Store" OR "/.hg/" OR "/.bzr/"' },
+  { category: 'Exposed files', dork: '{site} ".git-credentials" OR ".gitconfig" OR ".netrc" OR ".dockercfg" OR ".pypirc"' },
+  { category: 'Exposed files', dork: '{site} "backup.zip" OR "backup.tar.gz" OR "web.zip" OR "site.zip" OR "public_html.zip" OR "www.zip"' },
+  { category: 'Exposed files', dork: '{site} "dump.sql" OR "database.sql" OR "db.sql" OR "users.sql" OR "setup.sql" OR "backup.sql"' },
+  { category: 'Exposed files', dork: '{site} filetype:orig OR filetype:save OR filetype:rej OR filetype:sav OR filetype:copy OR filetype:inc' },
+  { category: 'Exposed files', dork: '{site} filetype:xls OR filetype:xlsx OR filetype:csv OR filetype:doc OR filetype:docx OR filetype:ppt OR filetype:pptx OR filetype:pdf inbody:confidential OR inbody:"internal use only" OR inbody:"do not distribute"' },
+  { category: 'Exposed files', dork: '{site} filetype:php OR filetype:aspx OR filetype:asp OR filetype:jsp OR filetype:jspx OR filetype:do OR filetype:action' },
 
   // exposed services
-  { category: 'Exposed services', dork: '{site} inurl:/grafana | intitle:"Grafana" | intitle:"Kibana" | inurl:/prometheus | intitle:"Prometheus Time Series"' },
-  { category: 'Exposed services', dork: '{site} inurl:/jenkins | intitle:"Dashboard [Jenkins]" | inurl:Jenkinsfile | inurl:.gitlab-ci.yml | inurl:.github/workflows | inurl:.travis.yml' },
-  { category: 'Exposed services', dork: '{site} intitle:"Kubernetes Dashboard" | inurl:/api/v1/namespaces | inurl:docker-compose.yml | inurl:/v2/_catalog | inurl:kubeconfig' },
-  { category: 'Exposed services', dork: '{site} inurl:/jira | inurl:/confluence | inurl:/wiki/spaces | inurl:/browse/ | intitle:"System Dashboard - Jira"' },
-  { category: 'Exposed services', dork: '{site} inurl:phpmyadmin | inurl:/adminer | inurl:/pgadmin | intitle:"phpMyAdmin" | intitle:"Adminer"' },
-  { category: 'Exposed services', dork: '{site} "server-status" apache | intitle:"Apache Status" | inurl:/server-info | inurl:/nginx_status' },
-  { category: 'Exposed services', dork: '{site} intitle:"Welcome to nginx" | intitle:"Apache2 Ubuntu Default Page" | intitle:"IIS Windows Server" | intitle:"Test Page for the HTTP Server"' },
-  { category: 'Exposed services', dork: '{site} intitle:"Apache Tomcat" | intitle:"GlassFish Server" | intitle:"WAMPSERVER" | intitle:"Domain Default page" | intitle:"502 Proxy Error"' },
+  { category: 'Exposed services', dork: '{site} "/grafana" OR intitle:"Grafana" OR intitle:"Kibana" OR "/prometheus" OR intitle:"Prometheus Time Series"' },
+  { category: 'Exposed services', dork: '{site} "/jenkins" OR intitle:"Dashboard [Jenkins]" OR Jenkinsfile OR ".gitlab-ci.yml" OR ".github/workflows" OR ".travis.yml"' },
+  { category: 'Exposed services', dork: '{site} intitle:"Kubernetes Dashboard" OR "/api/v1/namespaces" OR "docker-compose.yml" OR "/v2/_catalog" OR kubeconfig' },
+  { category: 'Exposed services', dork: '{site} "/jira" OR "/confluence" OR "/wiki/spaces" OR "/browse/" OR intitle:"System Dashboard - Jira"' },
+  { category: 'Exposed services', dork: '{site} phpmyadmin OR "/adminer" OR "/pgadmin" OR intitle:"phpMyAdmin" OR intitle:"Adminer"' },
+  { category: 'Exposed services', dork: '{site} "server-status" apache OR intitle:"Apache Status" OR "/server-info" OR "/nginx_status"' },
+  { category: 'Exposed services', dork: '{site} intitle:"Welcome to nginx" OR intitle:"Apache2 Ubuntu Default Page" OR intitle:"IIS Windows Server" OR intitle:"Test Page for the HTTP Server"' },
+  { category: 'Exposed services', dork: '{site} intitle:"Apache Tomcat" OR intitle:"GlassFish Server" OR intitle:"WAMPSERVER" OR intitle:"Domain Default page" OR intitle:"502 Proxy Error"' },
   /* Unauthenticated health and profiling endpoints leak build, config and
      sometimes heap data without looking like an admin panel. */
-  { category: 'Exposed services', dork: '{site} inurl:/metrics | inurl:/healthz | inurl:/readyz | inurl:/livez | inurl:/debug/pprof | inurl:/status.json' },
-  { category: 'Exposed services', dork: '{site} inurl:awstats | inurl:webalizer | inurl:munin | inurl:cacti | inurl:/stats | inurl:/monitoring' },
-  { category: 'Exposed services', dork: '{site} "stack trace" | "unhandled exception" | "undefined index" | "fatal error" | intitle:"exception" | inurl:/error | "Warning: mysql_connect()"' },
-  { category: 'Exposed services', dork: '{site} "sql syntax near" | "syntax error has occurred" | "incorrect syntax near" | "You have an error in your SQL syntax" | "ORA-01756"' },
-  { category: 'Exposed services', dork: '{site} intitle:"phpinfo()" | inurl:phpinfo.php | inurl:/info.php | "PHP Version" intitle:"phpinfo"' },
-  { category: 'Exposed services', dork: '{site} intext:"choose file" | intext:"select file" | intext:"upload PDF" | inurl:/upload | inurl:/fileupload' },
+  { category: 'Exposed services', dork: '{site} "/metrics" OR "/healthz" OR "/readyz" OR "/livez" OR "/debug/pprof" OR "/status.json"' },
+  { category: 'Exposed services', dork: '{site} awstats OR webalizer OR munin OR cacti OR "/stats" OR "/monitoring"' },
+  { category: 'Exposed services', dork: '{site} "stack trace" OR "unhandled exception" OR "undefined index" OR "fatal error" OR intitle:"exception" OR "/error" OR "Warning: mysql_connect()"' },
+  { category: 'Exposed services', dork: '{site} "sql syntax near" OR "syntax error has occurred" OR "incorrect syntax near" OR "You have an error in your SQL syntax" OR "ORA-01756"' },
+  { category: 'Exposed services', dork: '{site} intitle:"phpinfo()" OR "phpinfo.php" OR "/info.php" OR "PHP Version" intitle:"phpinfo"' },
+  { category: 'Exposed services', dork: '{site} inbody:"choose file" OR inbody:"select file" OR inbody:"upload PDF" OR "/upload" OR "/fileupload"' },
 
   // secrets
-  { category: 'Secrets & tokens', dork: '{site} filetype:js intext:"api_key" | intext:"apikey" | intext:"secret_key" | intext:"access_token" | intext:"client_secret"' },
-  { category: 'Secrets & tokens', dork: '{site} intext:"AKIA" | intext:"AIza" | intext:"sk_live_" | intext:"xoxb-" | intext:"xoxp-" | intext:"SG." | intext:"ghp_"' },
-  { category: 'Secrets & tokens', dork: '{site} intext:"sk-ant-" | intext:"sk-proj-" | intext:"glpat-" | intext:"npm_" | intext:"dop_v1_" | intext:"shpat_"' },
-  { category: 'Secrets & tokens', dork: '{site} intext:"BEGIN RSA PRIVATE KEY" | intext:"BEGIN OPENSSH PRIVATE KEY" | intext:"BEGIN PGP PRIVATE KEY"' },
-  { category: 'Secrets & tokens', dork: '{site} confidential | "employee only" | proprietary | "top secret" | classified | "trade secret" | internal | private filetype:log' },
-  { category: 'Secrets & tokens', dork: '{site} "password" | "credential" | "username" | "confidential" | "employee only" filetype:log' },
+  { category: 'Secrets & tokens', dork: '{site} filetype:js inbody:"api_key" OR inbody:"apikey" OR inbody:"secret_key" OR inbody:"access_token" OR inbody:"client_secret"' },
+  { category: 'Secrets & tokens', dork: '{site} inbody:"AKIA" OR inbody:"AIza" OR inbody:"sk_live_" OR inbody:"xoxb-" OR inbody:"xoxp-" OR inbody:"SG." OR inbody:"ghp_"' },
+  { category: 'Secrets & tokens', dork: '{site} inbody:"sk-ant-" OR inbody:"sk-proj-" OR inbody:"glpat-" OR inbody:"npm_" OR inbody:"dop_v1_" OR inbody:"shpat_"' },
+  { category: 'Secrets & tokens', dork: '{site} inbody:"BEGIN RSA PRIVATE KEY" OR inbody:"BEGIN OPENSSH PRIVATE KEY" OR inbody:"BEGIN PGP PRIVATE KEY"' },
+  { category: 'Secrets & tokens', dork: '{site} confidential OR "employee only" OR proprietary OR "top secret" OR classified OR "trade secret" OR internal OR private filetype:log' },
+  { category: 'Secrets & tokens', dork: '{site} "password" OR "credential" OR "username" OR "confidential" OR "employee only" filetype:log' },
 
   /* credentials by variable
    * Token prefixes above catch a leaked value; these catch the variable that
    * holds it. Config files often name the secret without exposing its format.
    * filetype: is a global filter, so one operator covers every alternative.
    */
-  { category: 'Credentials by name', dork: '{site} filetype:env "AWS_SECRET_ACCESS_KEY" | "AWS_ACCESS_KEY_ID" | "AWS_SESSION_TOKEN"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "GOOGLE_APPLICATION_CREDENTIALS" | "AZURE_CLIENT_SECRET" | "DIGITALOCEAN_TOKEN" | "HEROKU_API_KEY"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "DB_PASSWORD" | "DATABASE_URL" | "REDIS_URL" | "MONGO_URI" | "POSTGRES_PASSWORD"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "STRIPE_SECRET_KEY" | "TWILIO_AUTH_TOKEN" | "SENDGRID_API_KEY" | "MAILGUN_API_KEY"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "SLACK_TOKEN" | "SLACK_WEBHOOK" | "DISCORD_BOT_TOKEN" | "TELEGRAM_BOT_TOKEN"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "OPENAI_API_KEY" | "ANTHROPIC_API_KEY" | "COHERE_API_KEY" | "HUGGINGFACE_TOKEN"' },
-  { category: 'Credentials by name', dork: '{site} filetype:env "CIRCLE_TOKEN" | "TRAVIS_TOKEN" | "NPM_TOKEN" | "GH_TOKEN" | "GITLAB_TOKEN"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "AWS_SECRET_ACCESS_KEY" OR "AWS_ACCESS_KEY_ID" OR "AWS_SESSION_TOKEN"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "GOOGLE_APPLICATION_CREDENTIALS" OR "AZURE_CLIENT_SECRET" OR "DIGITALOCEAN_TOKEN" OR "HEROKU_API_KEY"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "DB_PASSWORD" OR "DATABASE_URL" OR "REDIS_URL" OR "MONGO_URI" OR "POSTGRES_PASSWORD"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "STRIPE_SECRET_KEY" OR "TWILIO_AUTH_TOKEN" OR "SENDGRID_API_KEY" OR "MAILGUN_API_KEY"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "SLACK_TOKEN" OR "SLACK_WEBHOOK" OR "DISCORD_BOT_TOKEN" OR "TELEGRAM_BOT_TOKEN"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "OPENAI_API_KEY" OR "ANTHROPIC_API_KEY" OR "COHERE_API_KEY" OR "HUGGINGFACE_TOKEN"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "CIRCLE_TOKEN" OR "TRAVIS_TOKEN" OR "NPM_TOKEN" OR "GH_TOKEN" OR "GITLAB_TOKEN"' },
   /* Build-time prefixes are inlined into client bundles, so a secret placed
      behind one is public the moment the site ships. */
-  { category: 'Credentials by name', dork: '{site} filetype:env "NEXT_PUBLIC_" | "REACT_APP_" | "VITE_" | "VUE_APP_" | "EXPO_PUBLIC_"' },
-  { category: 'Credentials by name', dork: '{site} filetype:json "private_key" "client_email" | "service_account" | "serviceAccountKey"' },
-  { category: 'Credentials by name', dork: '{site} filetype:json "firebase" "apiKey" | "firebase" "private_key" | "firebaseConfig"' },
+  { category: 'Credentials by name', dork: '{site} filetype:env "NEXT_PUBLIC_" OR "REACT_APP_" OR "VITE_" OR "VUE_APP_" OR "EXPO_PUBLIC_"' },
+  { category: 'Credentials by name', dork: '{site} filetype:json "private_key" "client_email" OR "service_account" OR "serviceAccountKey"' },
+  { category: 'Credentials by name', dork: '{site} filetype:json "firebase" "apiKey" OR "firebase" "private_key" OR "firebaseConfig"' },
 
   // off-site leaks
-  { category: 'Off-site exposure', dork: 'site:s3.amazonaws.com | site:storage.googleapis.com | site:blob.core.windows.net | site:digitaloceanspaces.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:r2.dev | site:sharepoint.com | site:onedrive.live.com | site:box.com | site:wetransfer.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:firebaseio.com | site:firebaseapp.com | site:firebasestorage.googleapis.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:pastebin.com | site:ghostbin.co | site:controlc.com | site:justpaste.it | site:rentry.co "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:jsfiddle.net | site:codepen.io | site:codebeautify.org | site:replit.com | site:codesandbox.io "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:github.com | site:gitlab.com | site:bitbucket.org | site:raw.githubusercontent.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:docs.google.com | site:drive.google.com | site:dropbox.com | site:groups.google.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:trello.com | site:notion.site | site:airtable.com | site:coda.io "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:documenter.getpostman.com | site:postman.com | site:swaggerhub.com | site:readme.io "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:jfrog.io | site:hub.docker.com | site:npmjs.com | site:pypi.org "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:openbugbounty.org | site:hackerone.com/reports | site:bugcrowd.com/disclosures "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:linkedin.com/in | site:twitter.com | site:reddit.com | site:stackoverflow.com "{domain}"' },
-  { category: 'Off-site exposure', dork: 'site:huggingface.co | site:kaggle.com | site:colab.research.google.com | site:wandb.ai "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:s3.amazonaws.com OR site:storage.googleapis.com OR site:blob.core.windows.net OR site:digitaloceanspaces.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:r2.dev OR site:sharepoint.com OR site:onedrive.live.com OR site:box.com OR site:wetransfer.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:firebaseio.com OR site:firebaseapp.com OR site:firebasestorage.googleapis.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:pastebin.com OR site:ghostbin.co OR site:controlc.com OR site:justpaste.it OR site:rentry.co "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:jsfiddle.net OR site:codepen.io OR site:codebeautify.org OR site:replit.com OR site:codesandbox.io "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:github.com OR site:gitlab.com OR site:bitbucket.org OR site:raw.githubusercontent.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:docs.google.com OR site:drive.google.com OR site:dropbox.com OR site:groups.google.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:trello.com OR site:notion.site OR site:airtable.com OR site:coda.io "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:documenter.getpostman.com OR site:postman.com OR site:swaggerhub.com OR site:readme.io "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:jfrog.io OR site:hub.docker.com OR site:npmjs.com OR site:pypi.org "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:openbugbounty.org OR site:hackerone.com/reports OR site:bugcrowd.com/disclosures "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:linkedin.com/in OR site:twitter.com OR site:reddit.com OR site:stackoverflow.com "{domain}"' },
+  { category: 'Off-site exposure', dork: 'site:huggingface.co OR site:kaggle.com OR site:colab.research.google.com OR site:wandb.ai "{domain}"' },
 
   // CMS & platforms
-  { category: 'CMS & platforms', dork: '{site} inurl:/wp-admin/admin-ajax.php | inurl:/wp-content/uploads | inurl:/wp-json/wp/v2/users | inurl:wp-config.php.bak' },
-  { category: 'CMS & platforms', dork: '{site} "Powered by Drupal" intext:Drupal | inurl:/user/login | inurl:/node/add | inurl:/admin/config' },
-  { category: 'CMS & platforms', dork: '{site} inurl:/administrator/index.php | intext:"Joomla!" | inurl:/index.php?option=com_' },
-  { category: 'CMS & platforms', dork: '{site} inurl:/content/dam | inurl:/jcr:content | inurl:/crx/de | inurl:/bin/wcm | inurl:/etc/clientlibs | inurl:/content/usergenerated' },
-  { category: 'CMS & platforms', dork: '{site} inurl:/sitecore | inurl:/umbraco | inurl:/typo3 | inurl:/magento_version | inurl:/ghost/api' },
-  { category: 'CMS & platforms', dork: '{site} inurl:/_next/static | inurl:/__nuxt | inurl:/.well-known/vercel | intext:"Powered by Shopify"' }
+  { category: 'CMS & platforms', dork: '{site} "/wp-admin/admin-ajax.php" OR "/wp-content/uploads" OR "/wp-json/wp/v2/users" OR "wp-config.php.bak"' },
+  { category: 'CMS & platforms', dork: '{site} "Powered by Drupal" inbody:Drupal OR "/user/login" OR "/node/add" OR "/admin/config"' },
+  { category: 'CMS & platforms', dork: '{site} "/administrator/index.php" OR inbody:"Joomla!" OR "/index.php?option=com_"' },
+  { category: 'CMS & platforms', dork: '{site} "/content/dam" OR "/jcr:content" OR "/crx/de" OR "/bin/wcm" OR "/etc/clientlibs" OR "/content/usergenerated"' },
+  { category: 'CMS & platforms', dork: '{site} "/sitecore" OR "/umbraco" OR "/typo3" OR "/magento_version" OR "/ghost/api"' },
+  { category: 'CMS & platforms', dork: '{site} "/_next/static" OR "/__nuxt" OR "/.well-known/vercel" OR inbody:"Powered by Shopify"' }
 ];
 
 // {d} is replaced with the bare domain, already URI-encoded.
