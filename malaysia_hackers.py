@@ -64,6 +64,19 @@ KEYWORDS = [
     "pentester",
     '"penetration tester"',
     '"penetration testing"',
+    "penetration",
+    "security",
+    "security engineer",
+    "hacking",
+    "ethical hacker",
+    "redteam",
+    "bug hunter",
+    "blockchain security",
+    "capture the flag",
+    "forensics",
+    "malware analysis",
+    "threat hunting",
+    "soc analyst",
     '"security researcher"',
     '"security research"',
     '"red team"',
@@ -104,28 +117,46 @@ def api_get(url, token=None, timeout=25):
         return json.loads(r.read().decode("utf-8", "replace")), remaining, reset
 
 
+def _parse_count(text):
+    """'1.8k' -> 1800, '747' -> 747, '' -> None."""
+    text = (text or "").strip().lower().replace(",", "")
+    if not text:
+        return None
+    try:
+        if text.endswith("k"):
+            return int(float(text[:-1]) * 1000)
+        if text.endswith("m"):
+            return int(float(text[:-1]) * 1000000)
+        return int(float(text))
+    except ValueError:
+        return None
+
+
 def scrape_profile(login):
     """Fallback when the core API is exhausted: parse the public profile page."""
     url = f"https://github.com/{login}"
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            body = r.read(600000).decode("utf-8", "replace")
+            body = r.read(800000).decode("utf-8", "replace")
     except Exception:  # noqa: BLE001
         return {}
     bio = re.search(r'<div[^>]*class="[^"]*user-profile-bio[^"]*"[^>]*>(.*?)</div>', body, re.S)
     loc = re.search(r'<span class="p-label">(.*?)</span>', body, re.S)
-    comp = re.search(r'data-ga-click="Profile, go to organization"[^>]*>.*?</svg>\s*(.*?)\s*</span>', body, re.S)
-    blog = re.search(r'<span class="p-label">(.*?)</span>', body, re.S)
+    comp = re.search(r'<span class="p-org">(.*?)</span>', body, re.S)
+    blog = re.search(r'<a rel="nofollow me" class="Link--primary wb-break-all" href="([^"]+)"', body)
+    fol = re.search(r'tab=followers"[^>]*>.*?<span class="text-bold color-fg-default">(.*?)</span>\s*followers', body, re.S)
+    rep = re.search(r'tab=repositories"[^>]*>.*?<span title="(.*?)"', body, re.S)
+    clean = lambda m: html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
     return {
         "login": login,
         "name": "",
-        "bio": html.unescape(re.sub(r"<[^>]+>", "", bio.group(1))).strip() if bio else "",
-        "company": html.unescape(re.sub(r"<[^>]+>", "", comp.group(1))).strip() if comp else "",
-        "location": html.unescape(re.sub(r"<[^>]+>", "", loc.group(1))).strip() if loc else "",
-        "blog": "",
-        "followers": None,
-        "public_repos": None,
+        "bio": clean(bio),
+        "company": clean(comp),
+        "location": clean(loc),
+        "blog": blog.group(1).strip() if blog else "",
+        "followers": _parse_count(fol.group(1)) if fol else None,
+        "public_repos": _parse_count(rep.group(1)) if rep else None,
         "html_url": url,
         "source": "html",
     }
@@ -222,26 +253,36 @@ def main():
     ap.add_argument("--out", help="markdown report path")
     ap.add_argument("--json", help="json output path")
     ap.add_argument("--search-delay", type=float, default=6.5)
+    ap.add_argument("--refresh", action="store_true", help="ignore cached search results")
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN")
     keywords = [k.strip() for k in args.keywords.split(",") if k.strip()] if args.keywords else KEYWORDS
     cache = load_cache()
+    searches = cache.setdefault("__searches__", {})
 
     hits = {}  # login -> list of keyword labels
     query_urls = []
     errors = []
     for i, kw in enumerate(keywords):
-        query = f'location:{args.location} {kw} type:user'
+        query = f"location:{args.location} {kw} type:user"
         query_urls.append((kw, query, build_search_url(query)))
+        if not args.refresh and query in searches:
+            logins = searches[query]
+            print(f"[=] {kw}: {len(logins)} result(s) (cached)", file=sys.stderr)
+            for login in logins:
+                hits.setdefault(login, []).append(kw)
+            continue
         items, err = search_users(query, args.per_query, token)
         if err:
             errors.append(f"{kw}: {err}")
             print(f"[!] {query} -> {err}", file=sys.stderr)
         else:
             print(f"[+] {kw}: {len(items)} result(s)", file=sys.stderr)
-            for it in items:
-                login = it["login"]
+            logins = [it["login"] for it in items]
+            searches[query] = logins
+            save_cache(cache)
+            for login in logins:
                 hits.setdefault(login, []).append(kw)
         if i != len(keywords) - 1:
             time.sleep(args.search_delay)

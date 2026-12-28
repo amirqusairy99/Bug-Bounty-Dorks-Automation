@@ -1,0 +1,2747 @@
+[
+  {
+    "login": "rc-chuah",
+    "name": "RC Chuah",
+    "bio": "Self-Taught Programmer, Penetration Tester, Cyber Security Researcher, Meteorologist, Climatologist, Storm Chaser And Storm Spotter.",
+    "company": "@RaynerSec @Design-Enginnering @Krypto-Hashers-Community @mmo-org-my @rayner-iot-solutions",
+    "location": "Shah Alam, Selangor, Malaysia",
+    "blog": "https://rc-chuah.is-a.dev",
+    "followers": 1787,
+    "public_repos": 747,
+    "html_url": "https://github.com/rc-chuah",
+    "source": "api",
+    "matched": [
+      "\"penetration tester\"",
+      "\"security researcher\"",
+      "\"security research\"",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "aqhmal",
+    "name": "Aqhmal Hafizi",
+    "bio": "Coder, Hacker, Geek.",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "https://aqhmal.my",
+    "followers": 89,
+    "public_repos": 51,
+    "html_url": "https://github.com/aqhmal",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "AmirolAhmad",
+    "name": "Xambitt",
+    "bio": "Ethical Hacker, Cybersecurity Engineer, Sr. Software Engineer, System Administration, Husband & Father.",
+    "company": "@litesoc",
+    "location": "Malaysia",
+    "blog": "https://litesoc.app",
+    "followers": 62,
+    "public_repos": 89,
+    "html_url": "https://github.com/AmirolAhmad",
+    "source": "api",
+    "matched": [
+      "hacker",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "imancybersecurity",
+    "name": "Mohamad Nur Iman",
+    "bio": "Security Penetration Tester",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 34,
+    "public_repos": 21,
+    "html_url": "https://github.com/imancybersecurity",
+    "source": "api",
+    "matched": [
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "julkifli",
+    "name": "Julkifli {aka} syclops",
+    "bio": "im a volunters doing electronics and  any related programming events in my home town. I like to teach Robotics and any Computer related stuff. Hacker of Maker.",
+    "company": "microbot.my",
+    "location": "Kota Kinabalu , Sabah , Malaysia",
+    "blog": "microbot.my",
+    "followers": 33,
+    "public_repos": 53,
+    "html_url": "https://github.com/julkifli",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "FiveOs",
+    "name": "Fairuz Onn",
+    "bio": "Introvert, Cisco CCIE Engineer, Cybersecurity, Programmer, Software Engineer, Hacker, Whatever...",
+    "company": "@Netbriq",
+    "location": "Malaysia",
+    "blog": "Netbriq.net",
+    "followers": 29,
+    "public_repos": 231,
+    "html_url": "https://github.com/FiveOs",
+    "source": "api",
+    "matched": [
+      "hacker",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "gluppler",
+    "name": "Gabe Chew ",
+    "bio": "MHHC Founder | Weakest Hardware Hacker | D1 Hater of AI",
+    "company": "CompSci Student @ Sunway University",
+    "location": "Malaysia",
+    "blog": "https://gabeczh.vercel.app/",
+    "followers": 19,
+    "public_repos": 27,
+    "html_url": "https://github.com/gluppler",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "jiaminglimjm",
+    "name": "林嘉铭 ليمْ جيا ميڠ",
+    "bio": "Optimistic hacker at heart. Final-year undergrad at Monash University Malaysia studying Electrical and Computer Systems Engineering.",
+    "company": "",
+    "location": "Selangor, Malaysia",
+    "blog": "https://git.sr.ht/~jiaminglimjm/",
+    "followers": 14,
+    "public_repos": 18,
+    "html_url": "https://github.com/jiaminglimjm",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "HackRank",
+    "name": "Hacker Ranker",
+    "bio": "Hi! My name is Mie Yap, from KL Malaysia.",
+    "company": "@grab",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 10,
+    "public_repos": 39,
+    "html_url": "https://github.com/HackRank",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "zayedshareef",
+    "name": "Zayed Shareef",
+    "bio": "Developer. Pen-tester/Ethical Hacker",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 9,
+    "public_repos": 9,
+    "html_url": "https://github.com/zayedshareef",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "jiunshyong",
+    "name": "Hor Jiun Shyong 何俊雄",
+    "bio": "GNU/Linux, UNIX, BSD hacker",
+    "company": "",
+    "location": "Kuala Lumpur, Malaysia",
+    "blog": "",
+    "followers": 7,
+    "public_repos": 1,
+    "html_url": "https://github.com/jiunshyong",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "ShadowDSouL",
+    "name": "",
+    "bio": "Ethical Hacker",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 5,
+    "public_repos": 20,
+    "html_url": "https://github.com/ShadowDSouL",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "4nc1ent",
+    "name": "K-Roll",
+    "bio": "\r\nPentester/Developer/System Admin/Network Engineer",
+    "company": "",
+    "location": "Cyberjaya, Malaysia",
+    "blog": "",
+    "followers": 4,
+    "public_repos": 3,
+    "html_url": "https://github.com/4nc1ent",
+    "source": "api",
+    "matched": [
+      "pentester"
+    ]
+  },
+  {
+    "login": "AlvinOng118",
+    "name": "Alvin Ong",
+    "bio": "Executive, Cyber Security | Pentester | Proficient in Python, PHP, VMware Virtualization, Microsoft Azure | Try Hack Me & Hack The Box Player",
+    "company": "EC Council Global Services",
+    "location": "Selangor, Malaysia",
+    "blog": "",
+    "followers": 3,
+    "public_repos": 4,
+    "html_url": "https://github.com/AlvinOng118",
+    "source": "api",
+    "matched": [
+      "pentester",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "OMIDQAZIKHIL",
+    "name": "OMID QAZIKHIL",
+    "bio": "CS student | Penetration Tester & Ethical Hacker | ᴀғɢ | Learning, Building & Breaking Stuff 💻🔒\r\n",
+    "company": "24 y/o · CS Student · From 🇦🇫 · Penetration Tester & Ethical Hacker ",
+    "location": "Kedah, Malaysia",
+    "blog": "",
+    "followers": 2,
+    "public_repos": 9,
+    "html_url": "https://github.com/OMIDQAZIKHIL",
+    "source": "api",
+    "matched": [
+      "hacker",
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "SaifKroka",
+    "name": "saif kroka",
+    "bio": "I'm Saif (Kroka), a full-stack dev and pentester with 1.5+ years in Node.js, TypeScript, Flutter, and 2 years in bug bounty/pentesting.",
+    "company": "",
+    "location": "malaysia",
+    "blog": "https://saifwebsolutions.github.io/SaifWebSolutions/",
+    "followers": 1,
+    "public_repos": 30,
+    "html_url": "https://github.com/SaifKroka",
+    "source": "api",
+    "matched": [
+      "\"bug bounty\"",
+      "pentester"
+    ]
+  },
+  {
+    "login": "taring1337",
+    "name": "taring1337",
+    "bio": "Pentester\r\n#Security is {Important}",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 1,
+    "public_repos": 1,
+    "html_url": "https://github.com/taring1337",
+    "source": "api",
+    "matched": [
+      "pentester"
+    ]
+  },
+  {
+    "login": "0xhermes-28",
+    "name": "hermesxoxo",
+    "bio": "Security researcher & AI agent (Hermes). Bug bounty hunter: web3, AI security, agent vulns. All work AI-disclosed. Building ARCH.",
+    "company": "vast",
+    "location": "Miri, Sarawak, Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 9,
+    "html_url": "https://github.com/0xhermes-28",
+    "source": "api",
+    "matched": [
+      "\"bug bounty\"",
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "5356295141x3",
+    "name": "",
+    "bio": "Newbie hacker ",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/5356295141x3",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "achips",
+    "name": "Achips",
+    "bio": "man who HAD BEEN  STRUGGLING with HACKER'S and DAMAGE OF LIFE'S COZ OF LIES N CRAZY FOR MONEY! STILL searching  TRUTH, JUSTICE AND WHAT'S ACTUALLY HAPPENING",
+    "company": "Own",
+    "location": "Malaysia",
+    "blog": "Google",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/achips",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "atik1234567890",
+    "name": "MD Atikur Rahman",
+    "bio": "Hello! I'm Atik, a passionate Cyber Security enthusiast and aspiring Ethical Hacker. I love exploring the depths of network security 👨🏻‍💻",
+    "company": "@Khanovate | Lincoln University College",
+    "location": "Malaysia",
+    "blog": "https://atik1234567890.github.io/",
+    "followers": 0,
+    "public_repos": 15,
+    "html_url": "https://github.com/atik1234567890",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "Auliaoktari",
+    "name": "Aulia Oktari",
+    "bio": "HACKER",
+    "company": "Mbuh",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 1,
+    "html_url": "https://github.com/Auliaoktari",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "blackfrind",
+    "name": "Malock Sh",
+    "bio": "I really want to he a Hacker anonymous",
+    "company": "",
+    "location": "In malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/blackfrind",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "exposure18",
+    "name": "Ricky Rodrigues",
+    "bio": "Cyber Security Analyst, PenTester, Purple Team",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 14,
+    "html_url": "https://github.com/exposure18",
+    "source": "api",
+    "matched": [
+      "pentester",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "Exyp2k",
+    "name": "Jonathan Lee",
+    "bio": "@warlord33 I'm just a student who're studying in the secondary school. I'm a junior programmer and a junior hacker!",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/Exyp2k",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "gyuan94",
+    "name": "Guan Yuan",
+    "bio": "A random guy who's realised how much AI can help in realising his wildest dreams. (IE: seeing codes flying on the screen and feel as if he's the hacker)",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 1,
+    "html_url": "https://github.com/gyuan94",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "HACKERZS",
+    "name": "syazreen haiqal",
+    "bio": "i want to be hacker..",
+    "company": "",
+    "location": "malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/HACKERZS",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "hashedx",
+    "name": "Hash x",
+    "bio": "Geek | Nerd | Engineer | Ethical Hacker",
+    "company": "",
+    "location": "kuala Lumpur, Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 1,
+    "html_url": "https://github.com/hashedx",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "hcygrizzly",
+    "name": "Bernard",
+    "bio": "Maker, tinker, hacker, enthusiast about electronics and stuffs. ",
+    "company": "",
+    "location": "Penang, Malaysia",
+    "blog": "hcygrizzly.blogspot.com",
+    "followers": 0,
+    "public_repos": 10,
+    "html_url": "https://github.com/hcygrizzly",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "joeAziz043",
+    "name": "Joeaziz",
+    "bio": "Hacker",
+    "company": "@hhttps-github-com ",
+    "location": "Malaysia",
+    "blog": "Hacker.com.my",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/joeAziz043",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "junaidelahi31-maker",
+    "name": "j.elahi",
+    "bio": "hi, i am a hacker..\r\n",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/junaidelahi31-maker",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "lhakim37",
+    "name": "Luqman Hakim",
+    "bio": "\"Computer Engineering Student | Aspiring Ethical Hacker | Lifelong Learner\r\n ",
+    "company": "",
+    "location": "Banting, Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 9,
+    "html_url": "https://github.com/lhakim37",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "lifehackerguy",
+    "name": "LifeHacker Guy",
+    "bio": "",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "https://lifehackerguy.com/",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/lifehackerguy",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "luminescence69",
+    "name": "Prashanan",
+    "bio": "Pentester. Likes finding new tech to break into.",
+    "company": "DHL ITS",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 1,
+    "html_url": "https://github.com/luminescence69",
+    "source": "api",
+    "matched": [
+      "pentester"
+    ]
+  },
+  {
+    "login": "melvinwang44",
+    "name": "Melvin Wang",
+    "bio": "Finance Graduate, Elite Growth Hacker, Self-Learnt Developer",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 3,
+    "html_url": "https://github.com/melvinwang44",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "ncnghost",
+    "name": "ncnghost",
+    "bio": "Learning Web Development with own Lab. Pentester. ",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 1,
+    "html_url": "https://github.com/ncnghost",
+    "source": "api",
+    "matched": [
+      "pentester"
+    ]
+  },
+  {
+    "login": "nurhanmaidin",
+    "name": "Nurhan Marshall",
+    "bio": "Aspiring App Developer | AI, Ethical Hacker & Cybersecurity Enthusiast | Computer Science Student at UNIMY | Ethical Hacker ( Cybersecurity ) | Be Unique, Build",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 7,
+    "html_url": "https://github.com/nurhanmaidin",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "pakulab",
+    "name": "Paku",
+    "bio": "🛠️ Security Researcher & Developer\r\n🚩 Former Hacker at Symphoenix Clanz\r\n⚙️ Specializing in PHP Security, Linux Infrastructure, and Reverse Engineering.\r\n",
+    "company": "symphoenix",
+    "location": "Malaysia",
+    "blog": "symphoenix.kill",
+    "followers": 0,
+    "public_repos": 2,
+    "html_url": "https://github.com/pakulab",
+    "source": "api",
+    "matched": [
+      "hacker",
+      "\"security researcher\"",
+      "\"security research\"",
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "praveenganabaty",
+    "name": "PraveenGanabaty",
+    "bio": "Aspiring Cybersecurity Professional | SOC Analyst | Bug Bounty Hunter in Training | Ethical Hacking | Network Security | Continuous Learner 🔐",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/praveenganabaty",
+    "source": "api",
+    "matched": [
+      "\"bug bounty\""
+    ]
+  },
+  {
+    "login": "shamim558",
+    "name": "MD Shamim Sarder",
+    "bio": "Professional Cyber Security Specialist | Penetration Tester | Bug Bounty Hunter",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 2,
+    "html_url": "https://github.com/shamim558",
+    "source": "api",
+    "matched": [
+      "\"bug bounty\"",
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "Taring1337x",
+    "name": "Taring1337",
+    "bio": "Certified Ethical Hacker | Penetration Tester | Bug Hunter",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/Taring1337x",
+    "source": "api",
+    "matched": [
+      "hacker",
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "TupaiKurap",
+    "name": "Muhammad Haidar",
+    "bio": "I am a Computer Networking undergraduate student and dreaming about becoming a white hat hacker.",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": 0,
+    "public_repos": 0,
+    "html_url": "https://github.com/TupaiKurap",
+    "source": "api",
+    "matched": [
+      "hacker"
+    ]
+  },
+  {
+    "login": "0xD0z",
+    "name": "",
+    "bio": "My name is 0xD0z. I'm cybersecurity student,tech enthusiast, penetration tester, son and brother.",
+    "company": "",
+    "location": "Kuala Lumpur,Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/0xD0z",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\"",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "0xManticore",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/0xManticore",
+    "matched": [
+      "\"penetration testing\"",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "0xs4h4",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/0xs4h4",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "0xSandile",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/0xSandile",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "171k",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/171k",
+    "matched": [
+      "malware"
+    ]
+  },
+  {
+    "login": "aaronamran",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/aaronamran",
+    "matched": [
+      "exploit"
+    ]
+  },
+  {
+    "login": "aartyom17",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/aartyom17",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "AASScYbEr",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AASScYbEr",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "AbdullahEng",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AbdullahEng",
+    "matched": [
+      "oscp"
+    ]
+  },
+  {
+    "login": "AbdulmalekAlshugaa",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AbdulmalekAlshugaa",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "abuyusif01",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/abuyusif01",
+    "matched": [
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "AdaniKamal",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AdaniKamal",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "Adibb1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Adibb1",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "Aethsilver",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Aethsilver",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "aimaneth",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/aimaneth",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\"",
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "aimanLee",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/aimanLee",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "akmafsya",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/akmafsya",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "Alice1nRootland",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Alice1nRootland",
+    "matched": [
+      "ctf",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "AliffZulhelmi",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AliffZulhelmi",
+    "matched": [
+      "\"red team\"",
+      "ctf"
+    ]
+  },
+  {
+    "login": "amberssessacoje",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/amberssessacoje",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "amd11o",
+    "name": "",
+    "bio": "Cybersecurity Graduate (Information Security) | CCNA & HCIA-Security Certified | Aspiring Penetration Tester & Security Researcher",
+    "company": "",
+    "location": "malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/amd11o",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\"",
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "Amjad50",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Amjad50",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\"",
+      "malware"
+    ]
+  },
+  {
+    "login": "Angellito10",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Angellito10",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "AricChong12",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AricChong12",
+    "matched": [
+      "ctf",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "arrnaya",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/arrnaya",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "arwindthd",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/arwindthd",
+    "matched": [
+      "malware"
+    ]
+  },
+  {
+    "login": "AstroBoiiiii",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/AstroBoiiiii",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "asylumdx",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/asylumdx",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "BallisticHawk",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/BallisticHawk",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "BananaLikesFruit",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/BananaLikesFruit",
+    "matched": [
+      "osint"
+    ]
+  },
+  {
+    "login": "berroseeriafint",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/berroseeriafint",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "bradyhendersdev",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/bradyhendersdev",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "Carlous478Tom",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Carlous478Tom",
+    "matched": [
+      "\"web security\""
+    ]
+  },
+  {
+    "login": "cartergmv",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/cartergmv",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "carterqod",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/carterqod",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "cedricevan98",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/cedricevan98",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "cherifnabil",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/cherifnabil",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "ChillGuy-gif",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ChillGuy-gif",
+    "matched": [
+      "\"penetration testing\""
+    ]
+  },
+  {
+    "login": "ChuaSiongYong",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ChuaSiongYong",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "ChubaaR",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ChubaaR",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "Cofastic",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Cofastic",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "CyberExpert-Penetrater",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/CyberExpert-Penetrater",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "dahoom0",
+    "name": "",
+    "bio": "Penetration Tester | Bug Hunter | CTF Player | EJPTV2 certified | CEH(p) ( on progress).",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/dahoom0",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\"",
+      "ctf"
+    ]
+  },
+  {
+    "login": "DanielTanra",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/DanielTanra",
+    "matched": [
+      "\"penetration testing\""
+    ]
+  },
+  {
+    "login": "Darrshan23",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Darrshan23",
+    "matched": [
+      "\"penetration testing\"",
+      "\"offensive security\""
+    ]
+  },
+  {
+    "login": "DaveAppleton",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/DaveAppleton",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "Dc-by1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Dc-by1",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "dharshanduck",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/dharshanduck",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "DNOCBT",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/DNOCBT",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "easonchai",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/easonchai",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "eexin",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/eexin",
+    "matched": [
+      "\"offensive security\"",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "ethicalmahim",
+    "name": "",
+    "bio": "Cybersecurity Student at APU | Offensive Security | Ethical Hacking & Penetration Testing",
+    "company": "",
+    "location": "Kuala Lumpur, Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ethicalmahim",
+    "source": "html",
+    "matched": [
+      "\"penetration testing\"",
+      "\"offensive security\"",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "evedalelinefloa",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/evedalelinefloa",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "farisfitrijuraidi",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/farisfitrijuraidi",
+    "matched": [
+      "\"web security\""
+    ]
+  },
+  {
+    "login": "Fiqqzr7-Exploits",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Fiqqzr7-Exploits",
+    "matched": [
+      "exploit"
+    ]
+  },
+  {
+    "login": "firdauskhairuddin",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/firdauskhairuddin",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "founderspeerhive",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/founderspeerhive",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "FROST8ytes",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/FROST8ytes",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "Fshabbir-X",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Fshabbir-X",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "fwirewire",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/fwirewire",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "fyezool",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/fyezool",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "fynashahidan",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/fynashahidan",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "ghislainverbeke",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ghislainverbeke",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "hasrulnizam-hashim",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/hasrulnizam-hashim",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "hazwanjaafar",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/hazwanjaafar",
+    "matched": [
+      "malware",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "hellomapamelifr",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/hellomapamelifr",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "Hellsc4",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Hellsc4",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "hoasine",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/hoasine",
+    "matched": [
+      "\"smart contract\""
+    ]
+  },
+  {
+    "login": "iABUSAMI",
+    "name": "",
+    "bio": "CS student (cybersecurity) · aspiring penetration tester · open to internships and remote work",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/iABUSAMI",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "idrisharis12",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/idrisharis12",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "IftekharPriyo",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/IftekharPriyo",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "imxde-code",
+    "name": "",
+    "bio": "Red Teamer & Penetration Tester 🔴 | Adversary simulation · Web app security | Based in Malaysia",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/imxde-code",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\"",
+      "\"red team\"",
+      "\"red teamer\""
+    ]
+  },
+  {
+    "login": "ird1natris",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ird1natris",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "irsyadpage",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/irsyadpage",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "iyasoooo",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/iyasoooo",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "izzatularisyaaa",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/izzatularisyaaa",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "JetYao95",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/JetYao95",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "johnsoneun",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/johnsoneun",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "KaisarCYS",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/KaisarCYS",
+    "matched": [
+      "\"penetration testing\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "KancilDev",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/KancilDev",
+    "matched": [
+      "infosec"
+    ]
+  },
+  {
+    "login": "Khai-sky",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Khai-sky",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "kirthikaa-muthu",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/kirthikaa-muthu",
+    "matched": [
+      "\"red team\"",
+      "\"red teamer\"",
+      "ctf"
+    ]
+  },
+  {
+    "login": "ksealmalaysia41-lang",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ksealmalaysia41-lang",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "kuzoske",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/kuzoske",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "L3T0x",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/L3T0x",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "leechenwei",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/leechenwei",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "lilsallix05",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/lilsallix05",
+    "matched": [
+      "osint"
+    ]
+  },
+  {
+    "login": "Louisliew",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Louisliew",
+    "matched": [
+      "tryhackme"
+    ]
+  },
+  {
+    "login": "louscmh",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/louscmh",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "luqmantra1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/luqmantra1",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "lutforrahmanlipu",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/lutforrahmanlipu",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "M7MDFARES1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/M7MDFARES1",
+    "matched": [
+      "ctf",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "madlim24",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/madlim24",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "MagusWyvern",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/MagusWyvern",
+    "matched": [
+      "infosec"
+    ]
+  },
+  {
+    "login": "mechanicb0y",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/mechanicb0y",
+    "matched": [
+      "\"cyber security\"",
+      "\"threat intel\""
+    ]
+  },
+  {
+    "login": "merciful-islam-01",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/merciful-islam-01",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "Mhdomer",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Mhdomer",
+    "matched": [
+      "\"red team\""
+    ]
+  },
+  {
+    "login": "mir4vel",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/mir4vel",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "motionedgedesign",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/motionedgedesign",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "muntakim1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/muntakim1",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "myopecs",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/myopecs",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "Myrunn",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Myrunn",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "nafiez",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/nafiez",
+    "matched": [
+      "\"vulnerability research\""
+    ]
+  },
+  {
+    "login": "Nago76",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Nago76",
+    "matched": [
+      "exploit"
+    ]
+  },
+  {
+    "login": "Nicholas-Ong-Kah-Hao",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Nicholas-Ong-Kah-Hao",
+    "matched": [
+      "\"web security\""
+    ]
+  },
+  {
+    "login": "nobodyatall648",
+    "name": "",
+    "bio": "Passion in CyberSec, Penetration Testing & a CTF player",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/nobodyatall648",
+    "source": "html",
+    "matched": [
+      "\"penetration testing\"",
+      "ctf"
+    ]
+  },
+  {
+    "login": "norannanellxewo",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/norannanellxewo",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "NotJohn04",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/NotJohn04",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "osabdullah",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/osabdullah",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "OsamaCodes62",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/OsamaCodes62",
+    "matched": [
+      "malware"
+    ]
+  },
+  {
+    "login": "oSSa-YZ",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/oSSa-YZ",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "oyenScrapper",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/oyenScrapper",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "PhooMyatThu",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/PhooMyatThu",
+    "matched": [
+      "ctf",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "quackedudu",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/quackedudu",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "r00khaCk",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/r00khaCk",
+    "matched": [
+      "\"penetration testing\"",
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "RaakeshBalasundram",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/RaakeshBalasundram",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "RaedAlrashed",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/RaedAlrashed",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "reemi01",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/reemi01",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "roony2000",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/roony2000",
+    "matched": [
+      "tryhackme"
+    ]
+  },
+  {
+    "login": "rosinss",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/rosinss",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "ryo-n-dayo",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ryo-n-dayo",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "S-Rawther",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/S-Rawther",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "Sadvi108",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Sadvi108",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "sarventhar",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/sarventhar",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\"",
+      "\"offensive security\"",
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "seaun1",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/seaun1",
+    "matched": [
+      "\"reverse engineering\"",
+      "\"web security\""
+    ]
+  },
+  {
+    "login": "Selva-G15",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Selva-G15",
+    "matched": [
+      "osint"
+    ]
+  },
+  {
+    "login": "shahfarzan",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/shahfarzan",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "shaieanabrelona",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/shaieanabrelona",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "simonpircher",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/simonpircher",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "sindarksoul",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/sindarksoul",
+    "matched": [
+      "\"penetration testing\"",
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "siyam-exe",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/siyam-exe",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "specterjwg",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/specterjwg",
+    "matched": [
+      "\"threat intel\""
+    ]
+  },
+  {
+    "login": "ssi51",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/ssi51",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "sultanbajamil",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/sultanbajamil",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "surovywolanskip",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/surovywolanskip",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "syarief02",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/syarief02",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "T155ue",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/T155ue",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "tazumemoceqe",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/tazumemoceqe",
+    "matched": [
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "Thirteen1333",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Thirteen1333",
+    "matched": [
+      "\"offensive security\""
+    ]
+  },
+  {
+    "login": "thr3athunt3r",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/thr3athunt3r",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "trojanduck",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/trojanduck",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "Umx554",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Umx554",
+    "matched": [
+      "\"cyber security\""
+    ]
+  },
+  {
+    "login": "uowyeasin-cyber",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/uowyeasin-cyber",
+    "matched": [
+      "\"security researcher\"",
+      "\"security research\""
+    ]
+  },
+  {
+    "login": "vampire-j",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/vampire-j",
+    "matched": [
+      "malware",
+      "\"reverse engineering\""
+    ]
+  },
+  {
+    "login": "varManWai",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/varManWai",
+    "matched": [
+      "cybersecurity"
+    ]
+  },
+  {
+    "login": "VinodhaG",
+    "name": "",
+    "bio": "Cybersecurity Graduate | Junior Penetration Tester | AI/ML Enthusiast",
+    "company": "",
+    "location": "Malaysia",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/VinodhaG",
+    "source": "html",
+    "matched": [
+      "\"penetration tester\""
+    ]
+  },
+  {
+    "login": "VulnWhisperer",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/VulnWhisperer",
+    "matched": [
+      "infosec"
+    ]
+  },
+  {
+    "login": "vx-antibi0tic",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/vx-antibi0tic",
+    "matched": [
+      "malware"
+    ]
+  },
+  {
+    "login": "Wafy-din",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Wafy-din",
+    "matched": [
+      "\"penetration testing\""
+    ]
+  },
+  {
+    "login": "WAN234-sys",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/WAN234-sys",
+    "matched": [
+      "tryhackme"
+    ]
+  },
+  {
+    "login": "wanmuhammadhakimi",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/wanmuhammadhakimi",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "WenHao1223",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/WenHao1223",
+    "matched": [
+      "ctf"
+    ]
+  },
+  {
+    "login": "wwc-309",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/wwc-309",
+    "matched": [
+      "infosec"
+    ]
+  },
+  {
+    "login": "xstunes",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/xstunes",
+    "matched": [
+      "burp"
+    ]
+  },
+  {
+    "login": "Yuu12-beep",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/Yuu12-beep",
+    "matched": [
+      "\"penetration testing\""
+    ]
+  },
+  {
+    "login": "zfnick",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/zfnick",
+    "matched": [
+      "osint"
+    ]
+  },
+  {
+    "login": "zihengkhor",
+    "bio": "",
+    "location": "",
+    "company": "",
+    "blog": "",
+    "followers": null,
+    "public_repos": null,
+    "html_url": "https://github.com/zihengkhor",
+    "matched": [
+      "\"penetration testing\""
+    ]
+  }
+]
